@@ -1,0 +1,97 @@
+<svg width="800" height="450" viewBox="0 0 800 450" fill="none" xmlns="http://www.w3.org/2000/svg" aria-labelledby="title desc">
+  <title id="title">Blinkit Sales Analysis - Power BI Dashboard Project Cover</title>
+  <desc id="desc">Abstract visualization representing business intelligence dashboard with KPI cards, trend charts, regional maps, and data slicers</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="50%" stop-color="#0c1222"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="200" cy="100" r="180" fx="200" fy="100">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="600" cy="150" r="160" fx="600" fy="150">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow3" cx="400" cy="350" r="200" fx="400" fy="350">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  
+  <rect width="800" height="450" fill="url(#bgGrad)"/>
+  <ellipse cx="200" cy="100" rx="180" ry="180" fill="url(#glow1)"/>
+  <ellipse cx="600" cy="150" rx="160" ry="160" fill="url(#glow2)"/>
+  <ellipse cx="400" cy="350" rx="200" ry="200" fill="url(#glow3)"/>
+  
+  <g>
+    <g>
+      <rect x="60" y="80" width="160" height="100" rx="8" fill="#0c1222" stroke="#1e293b" stroke-width="1" opacity="0.9"/>
+      <rect x="70" y="95" width="40" height="40" rx="6" fill="url(#emeraldGrad)" opacity="0.9"/>
+      <text x="140" y="200" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#f8fafc" text-anchor="middle">REVENUE</text>
+      <text x="140" y="218" font-family="system-ui, sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">₹2.4M</text>
+      <text x="140" y="234" font-family="system-ui, sans-serif" font-size="9" fill="#10b981" text-anchor="middle">▲ 12.5%</text>
+    </g>
+    
+    <g>
+      <rect x="320" y="80" width="160" height="100" rx="8" fill="#0c1222" stroke="#1e293b" stroke-width="1" opacity="0.9"/>
+      <rect x="330" y="95" width="40" height="40" rx="6" fill="url(#cyanGrad)" opacity="0.9"/>
+      <text x="400" y="200" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#f8fafc" text-anchor="middle">ORDERS</text>
+      <text x="400" y="218" font-family="system-ui, sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">48.7K</text>
+      <text x="400" y="234" font-family="system-ui, sans-serif" font-size="9" fill="#06b6d4" text-anchor="middle">▲ 8.2%</text>
+    </g>
+    
+    <g>
+      <rect x="580" y="80" width="160" height="100" rx="8" fill="#0c1222" stroke="#1e293b" stroke-width="1" opacity="0.9"/>
+      <rect x="590" y="95" width="40" height="40" rx="6" fill="url(#amberGrad)" opacity="0.9"/>
+      <text x="660" y="200" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#f8fafc" text-anchor="middle">AVG VALUE</text>
+      <text x="660" y="218" font-family="system-ui, sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">₹492</text>
+      <text x="660" y="234" font-family="system-ui, sans-serif" font-size="9" fill="#f59e0b" text-anchor="middle">▲ 3.1%</text>
+    </g>
+  </g>
+  
+  <g>
+    <path d="M80 300 Q180 250 300 300 Q420 350 540 300 Q660 250 720 300" stroke="url(#emeraldGrad)" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.7">
+      <animate attributeName="stroke-dashoffset" values="0;-800;0" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dasharray" values="100,50" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M80 330 Q180 290 300 330 Q420 370 540 330 Q660 290 720 330" stroke="url(#cyanGrad)" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.4">
+      <animate attributeName="stroke-dashoffset" values="0;-800;0" dur="3.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M80 360 Q180 320 300 360 Q420 400 540 360 Q660 320 720 360" stroke="url(#amberGrad)" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.3">
+      <animate attributeName="stroke-dashoffset" values="0;-800;0" dur="3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  
+  <g>
+    <circle cx="200" cy="380" r="6" fill="url(#emeraldGrad)" opacity="0.9">
+      <animate attributeName="r" values="6;10;6" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="400" cy="380" r="8" fill="url(#cyanGrad)" opacity="0.9">
+      <animate attributeName="r" values="8;12;8" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="380" r="6" fill="url(#amberGrad)" opacity="0.9">
+      <animate attributeName="r" values="6;10;6" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="400" y="50" font-size="28" font-weight="700" fill="#f8fafc">BLINKIT SALES</text>
+    <text x="400" y="80" font-size="14" font-weight="400" fill="#94a3b8">Power BI Analytics Dashboard</text>
+    <text x="400" y="430" font-size="11" font-weight="500" fill="#10b981">DAX Measures • Power Query • KPI Visualization</text>
+  </g>
+</svg>
